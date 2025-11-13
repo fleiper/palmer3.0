@@ -1,0 +1,52 @@
+section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    margin-block: 10px;
+}
+
+input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+}
+
+.registro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 50vw;
+    height: 100dvh;
+    margin-bottom: 1px solid cyan;
+}
+
+label {
+    display: flex;
+}
+
+a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    padding: 5px;;
+    background-color: blue;
+    color:white;
+    transition: transform 0.3s ease;
+
+}
+a:hover{
+  transform: translateY(-3px);
+}
+
+
+.image {
+    background-image: url('/public/fundo_cadastro.png');
+}
